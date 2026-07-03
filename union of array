@@ -1,0 +1,14 @@
+#include <iostream>
+#include <set>
+using namespace std;
+int main() {
+    set<int> s = {1, 2, 3};
+    set<int> s2 = {3, 4, 5};
+    s.insert(s2.begin(), s2.end());
+    cout << "Union of arrays: ";
+    for(int x : s) cout << x << " ";
+    return 0;
+}
+
+Result-
+Union of arrays: 1 2 3 4 5
