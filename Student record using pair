@@ -1,0 +1,15 @@
+#include <iostream>
+#include <set>
+using namespace std;
+int main() {
+    set<pair<string, int>> s = {{"vikky", 101}, {"Priya", 102}, {"sahil", 103}};
+    cout << "Student Records:" << endl;
+    for(auto i : s) cout << i.first << " : " << i.second << endl;
+    return 0;
+}
+
+Result-
+Student Records:
+Amit : 103
+Priya : 102
+Rahul : 101
