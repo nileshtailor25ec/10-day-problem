@@ -1,0 +1,13 @@
+#include <iostream>
+#include <set>
+using namespace std;
+int main() {
+    int arr[] = {9, 1, 9, 2, 3, 1, 4};
+    set<int> s(arr, arr + 7);
+    cout << "After removing duplicates: ";
+    for(int x : s) cout << x << " ";
+    return 0;
+}
+
+Result-
+After removing duplicates: 1 2 3 4 9
