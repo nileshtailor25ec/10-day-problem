@@ -1,0 +1,13 @@
+#include <iostream>
+#include <set>
+using namespace std;
+int main() {
+    set<int> s1 = {1, 2, 3, 4, 5};
+    int arr[] = {3, 4, 5, 6, 7};
+    cout << "Intersection: ";
+    for(int x : arr) if(s1.count(x)) cout << x << " ";
+    return 0;
+}
+
+Result-
+Intersection: 3 4 5
